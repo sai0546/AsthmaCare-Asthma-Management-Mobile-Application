@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "633946922374",
+    "project_id": "asthmacare-f17c8",
+    "storage_bucket": "asthmacare-f17c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633946922374:android:f87d6542ea4bccdfb1a007",
+        "android_client_info": {
+          "package_name": "com.asthmacare.asthmacare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "633946922374-fsvv794trkdhftthus9dajfnq9m4ob4l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDhVxHMsHxEQbovKTBknHw4-qUdhZ-aHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "633946922374-fsvv794trkdhftthus9dajfnq9m4ob4l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
