@@ -200,4 +200,4 @@ asthmacare/
 **Disclaimer:** AsthmaCare is a supplementary health tracking tool and is **NOT** a substitute for professional medical advice, diagnosis, or emergency response. In case of life-threatening breathing difficulty, always use the **SOS** button or dial local emergency services (911/108) immediately.
 
 ---
-                                                             © 2026 AsthmaCare Project 
+                                                 © 2026 AsthmaCare Project 
